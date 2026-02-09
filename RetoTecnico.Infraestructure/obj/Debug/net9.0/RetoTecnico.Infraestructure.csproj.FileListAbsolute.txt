@@ -1,0 +1,17 @@
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\bin\Debug\net9.0\RetoTecnico.Infraestructure.deps.json
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\bin\Debug\net9.0\RetoTecnico.Infraestructure.runtimeconfig.json
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\bin\Debug\net9.0\RetoTecnico.Infraestructure.dll
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\bin\Debug\net9.0\RetoTecnico.Infraestructure.pdb
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\bin\Debug\net9.0\RetoTecnico.Core.dll
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\bin\Debug\net9.0\RetoTecnico.Core.pdb
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\obj\Debug\net9.0\RetoTecnico.Infraestructure.csproj.AssemblyReference.cache
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\obj\Debug\net9.0\RetoTecnico.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\obj\Debug\net9.0\RetoTecnico.Infraestructure.AssemblyInfoInputs.cache
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\obj\Debug\net9.0\RetoTecnico.Infraestructure.AssemblyInfo.cs
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\obj\Debug\net9.0\RetoTecnico.Infraestructure.csproj.CoreCompileInputs.cache
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\obj\Debug\net9.0\RetoTecn.B5765F34.Up2Date
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\obj\Debug\net9.0\RetoTecnico.Infraestructure.dll
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\obj\Debug\net9.0\refint\RetoTecnico.Infraestructure.dll
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\obj\Debug\net9.0\RetoTecnico.Infraestructure.pdb
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\obj\Debug\net9.0\RetoTecnico.Infraestructure.genruntimeconfig.cache
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Infraestructure\obj\Debug\net9.0\ref\RetoTecnico.Infraestructure.dll

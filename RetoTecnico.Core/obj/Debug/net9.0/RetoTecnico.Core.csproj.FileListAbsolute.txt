@@ -1,0 +1,11 @@
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Core\bin\Debug\net9.0\RetoTecnico.Core.deps.json
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Core\bin\Debug\net9.0\RetoTecnico.Core.dll
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Core\bin\Debug\net9.0\RetoTecnico.Core.pdb
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Core\obj\Debug\net9.0\RetoTecnico.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Core\obj\Debug\net9.0\RetoTecnico.Core.AssemblyInfoInputs.cache
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Core\obj\Debug\net9.0\RetoTecnico.Core.AssemblyInfo.cs
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Core\obj\Debug\net9.0\RetoTecnico.Core.csproj.CoreCompileInputs.cache
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Core\obj\Debug\net9.0\RetoTecnico.Core.dll
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Core\obj\Debug\net9.0\refint\RetoTecnico.Core.dll
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Core\obj\Debug\net9.0\RetoTecnico.Core.pdb
+D:\Proyectos\RetoTecnico\RetoTecnico.API\RetoTecnico.Core\obj\Debug\net9.0\ref\RetoTecnico.Core.dll
